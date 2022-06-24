@@ -6,8 +6,6 @@
 ## Player
 Player에게는 자신의 턴이 왔음을 알려주는 notifyTurn, 입력된 단어를 반환하는 getWord, 단어 입력이 성공했는지를 알려주는 notifySuccessed 메써드가 필요하다.
 
-처음 environment에서 player thread 실행. 실행 직후 player에서 wait.
-
 
 ### ConsoleInputPlayer
 콘솔을 통해서 입력을 받는 Player.
