@@ -6,6 +6,9 @@
 ## Player
 Player에게는 자신의 턴이 왔음을 알려주는 notifyTurn, 입력된 단어를 반환하는 getWord, 단어 입력이 성공했는지를 알려주는 notifySuccessed 메써드가 필요하다.
 
+처음 environment에서 player thread 실행. 실행 직후 player에서 wait.
+
+
 ### ConsoleInputPlayer
 콘솔을 통해서 입력을 받는 Player.
 
@@ -14,3 +17,4 @@ Socket 통신을 통해서 client로부터 입력을 받는 Player
 
 ## Environment
 Environment는 플레이어의 입력을 처리하고 게임을 진행하는 과정이 필요하다. Environment에서 특정 플레이어의 턴이 되면 해당 플레이어의 Player#notifyTurn 메써드를 호출한다. 그 이후 Player#getWord를 통해서 해당 플레이어의 단어를 가져오고 해당 단어의 사용 가능 여부를 검사한다. 이후 검사 결과를 Player#notifySuccessed를 통해 알려주고 결과에 따라서 게임을 진행시킨다. 플레이어의 입력을 받다가 제한 시간을 초과하면 플레이어에게 게임이 종료되었음을 알린다.
+
