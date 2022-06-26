@@ -26,12 +26,12 @@ Sever에서 수행하는 역할은 플레이어와 통신과 게임 진행.
 Client에서 수행하는 역할은 서버와 통신과 플레이어 입력 처리 및 게임 display
 
 <p>
-Server
-- client1
--- displayer
--- playerInputHandler
-- client2
--- displayer
--- playerInputHandler
+Server <br>
+- client1 <br>
+-- displayer <br>
+-- playerInputHandler <br>
+- client2 <br>
+-- displayer <br>
+-- playerInputHandler <br>
 
 </p>
