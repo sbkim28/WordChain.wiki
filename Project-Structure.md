@@ -16,3 +16,7 @@ Socket 통신을 통해서 client로부터 입력을 받는 Player
 ## Environment
 Environment는 플레이어의 입력을 처리하고 게임을 진행하는 과정이 필요하다. Environment에서 특정 플레이어의 턴이 되면 해당 플레이어의 Player#notifyTurn 메써드를 호출한다. 그 이후 Player#getWord를 통해서 해당 플레이어의 단어를 가져오고 해당 단어의 사용 가능 여부를 검사한다. 이후 검사 결과를 Player#notifySuccessed를 통해 알려주고 결과에 따라서 게임을 진행시킨다. 플레이어의 입력을 받다가 제한 시간을 초과하면 플레이어에게 게임이 종료되었음을 알린다.
 
+## 게임 통신
+
+Server Environment
+Client Environment 가 필요하다.
