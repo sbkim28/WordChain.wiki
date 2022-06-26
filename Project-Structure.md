@@ -6,6 +6,9 @@
 ## Player
 Player에게는 자신의 턴이 왔음을 알려주는 notifyTurn, 입력된 단어를 반환하는 getWord, 단어 입력이 성공했는지를 알려주는 notifySuccessed 메써드가 필요하다.
 
+<p>
+플레이어는 디스플레이를 처리하는 클래스와, 플레이어 인풋을 받는 클래스로 구성된다.
+</p>
 
 ### ConsoleInputPlayer
 콘솔을 통해서 입력을 받는 Player.
@@ -18,24 +21,6 @@ Environment는 플레이어의 입력을 처리하고 게임을 진행하는 과
 
 ## 게임 통신
 
-Server Environment
-Client Environment 가 필요하다.
-Client Environment에 Player method를 delegate해야 한다.
-<br>
-Sever에서 수행하는 역할은 플레이어와 통신과 게임 진행.
-Client에서 수행하는 역할은 서버와 통신과 플레이어 입력 처리 및 게임 display
-
-<p>
-Server <br>
-- client1 <br>
--- displayer <br>
--- playerInputHandler <br>
-- client2 <br>
--- displayer <br>
--- playerInputHandler <br>
-
-</p>
-
 <p>
 ServerEnvironment <br>
 - Player (ConsoleInputPlayer) <br>
@@ -44,3 +29,4 @@ ClientEnvironment <br>
 - Player (ConsoleInputPlayer) <br>
 - Player (SocketPlayer) <br>
 </p>
+
