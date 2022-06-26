@@ -35,3 +35,12 @@ Server <br>
 -- playerInputHandler <br>
 
 </p>
+
+<p>
+ServerEnvironment <br>
+- Player (ConsoleInputPlayer) <br>
+- Player (SocketPlayer) <br>
+ClientEnvironment <br>
+- Player (ConsoleInputPlayer) <br>
+- Player (SocketPlayer) <br>
+</p>
