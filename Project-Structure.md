@@ -20,3 +20,4 @@ Environment는 플레이어의 입력을 처리하고 게임을 진행하는 과
 
 Server Environment
 Client Environment 가 필요하다.
+Client Environment에 Player method를 delegate해야 한다.
